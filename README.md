@@ -23,7 +23,7 @@ A production-ready, local password manager engineered with a security-first appr
 
 ```plaintext
 ├── Backend & Logic   :  C# .NET 8.0, .NET Core, LINQ, Multithreading
-├── Security & Crypto :  Argon2id, AES-GCM, HKDF, Secure Memory, Data Sanitization
+├── Security & Crypto :  Argon2id, AES-GCM, Secure Memory, Data Sanitization
 ├── Frontend/UI       :  WPF, XAML, MVVM Pattern, Custom Control Styling
 └── Tooling & OS      :  Git, GitHub, Visual Studio, Windows Internals
 ```
